@@ -1,4 +1,4 @@
-﻿using TicketApi.DTOs;
+﻿using TicketApi.Dto;
 using TicketApi.Models;
 
 namespace TicketApi.Interface

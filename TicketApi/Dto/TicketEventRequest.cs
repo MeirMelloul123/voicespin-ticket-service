@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace TicketApi.DTOs
+namespace TicketApi.Dto
 {
     public class TicketEventRequest
     {

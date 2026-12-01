@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using TicketApi.DTOs;
+using TicketApi.Dto;
 using TicketApi.Interface;
 
 namespace TicketApi.Controllers
