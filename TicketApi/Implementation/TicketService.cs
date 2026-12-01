@@ -47,6 +47,14 @@ namespace TicketApi.Implementation
             }
             catch (DbUpdateException ex)
             {
+                _dbContext.ChangeTracker.Clear();
+
+                var duplicateAfterConflict = await GetExistingDuplicateResponseAsync(request);
+                if (duplicateAfterConflict != null)
+                {
+                    return duplicateAfterConflict;
+                }
+
                 _logger.LogError(
                     ex,
                     "An error occurred while saving changes for event {EventId} and ticket {TicketId}",
