@@ -25,6 +25,6 @@ namespace TicketApi.Models
         [Column("created_date")]
         public DateTime CreatedDate { get; set; }
         [ForeignKey(nameof(TicketId))]
-        public Ticket? Ticket { get; set; } = null!;
+        public Ticket Ticket { get; set; } = null!;
     }
 }

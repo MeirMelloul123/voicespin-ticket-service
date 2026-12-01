@@ -1,5 +1,7 @@
 
 using Microsoft.EntityFrameworkCore;
+using TicketApi.Implementation;
+using TicketApi.Interface;
 
 namespace TicketApi
 {
@@ -12,6 +14,7 @@ namespace TicketApi
             // Add services to the container.
             builder.Services.AddDbContext<TicketDbContext>(options =>
                 options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+            builder.Services.AddScoped<ITicketService,TicketService>();
             builder.Services.AddControllers();
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
