@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using TicketApi.DTOs;
+using TicketApi.Dto;
 using TicketApi.Interface;
 using TicketApi.Models;
 
